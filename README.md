@@ -13,7 +13,7 @@ Es un sitio estático: no necesita Node, npm ni compilación. El contador muestr
 
 ## Evidencia y límites
 
-La página distingue entre resultados confirmados y pendientes. En esta versión ya se integran el apogeo simulado, la lectura del altímetro, las gráficas, fotografías y videos locales. El reporte IMRaD completo todavía está en revisión y no se publica como versión final.
+La página distingue entre resultados confirmados y pendientes. En esta versión ya se integran el apogeo simulado, la lectura del altímetro, las gráficas, fotografías, videos locales y el reporte IMRaD final mediante un botón de consulta.
 
 No se incluyeron matrículas ni la imagen de referencia `thispersondoesnotexist.jpg`. Antes de publicar, el equipo debe confirmar que cuenta con autorización para las fotografías individuales y grupales.
 
